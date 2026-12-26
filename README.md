@@ -12,6 +12,9 @@ A curated, opinionated list of high-quality **remote** Model Context Protocol (M
 [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is a protocol that enables AI models to interact with external tools and resources. Remote MCP servers allow clients to securely connect to these services over the internet.
 
 ### What are Connectors?
+- [RAQIM](https://raqim.pro) `https://raqim.pro/mcp`
+  [![RAQIM MCP connector](https://glama.ai/mcp/connectors/pro.raqim/raqim/badges/score.svg)](https://glama.ai/mcp/connectors/pro.raqim/raqim)
+  🔐 - Shared project memory, brand voice rules, and Zaviya editorial angles synced across ChatGPT, Claude, Google Gemini, and remote MCP clients via OAuth.
 
 This is OpenAI and Anthropic's branding for connecting to remote MCP servers.
 
